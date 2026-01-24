@@ -2,7 +2,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv%3A2510.11178-blue)](https://arxiv.org/abs/2510.11178)
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-Incomple%2FBLEnD--Vis-yellow)](https://huggingface.co/datasets/Incomple/BLEnD-Vis)
-[![License](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-CC--BY--SA--4.0-green.svg)](LICENSE)
 
 This repository provides the dataset and code for reproducing the **BLEnD-Vis** benchmark, which evaluates Vision-Language Models (VLMs) on culturally grounded knowledge under linguistic rephrasings and visual modalities.
 
@@ -339,7 +339,6 @@ If you use this dataset or code, please cite:
     year         = {2025},
     eprint       = {2510.11178},
     archivePrefix= {arXiv},
-    primaryClass = {cs.CV},
     url          = {https://arxiv.org/abs/2510.11178}
 }
 ```
@@ -358,16 +357,10 @@ Bryan Chen Zhengyu Tan and Weihua Zheng contributed equally.
 
 ## 📜 License
 
-Code in this repo is licensed under Apache 2.0 (see [LICENSE](LICENSE)). The dataset snapshot under `data/` follows the MIT license (see `data/README.md`).
+This repository (code and dataset artifacts) is licensed under CC BY-SA 4.0 (see [LICENSE](LICENSE)).
 
 ## 🙏 Acknowledgments
 
 - This work extends the [BLEnD](https://github.com/nayeon212/BLEnD) benchmark
 - Image generation powered by Google Gemini
 - Question rephrasing via OpenAI GPT-4o
-
-## 📧 Contact
-
-For questions or issues, please open a GitHub issue.
-
-Corresponding author (paper): Bryan Chen Zhengyu Tan.
